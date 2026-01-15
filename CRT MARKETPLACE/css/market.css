@@ -1,0 +1,181 @@
+/* ================================
+   CRT Marketplace Theme
+   60-30-10 Color Rule
+   Primary: #dcf4ff (Background)
+   Secondary: #BAD1FD (Sections)
+   Accent: #035677 (Highlights)
+   ================================ */
+
+/* Global Styles */
+body {
+  background-color: #dcf4ff; /* dominant background */
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #fff; /* secondary */
+}
+.navbar .navbar-brand {
+  color: #035677; /* accent for logo/title */
+}
+.navbar .small {
+  color: #333;
+}
+
+/* Sidebar */
+#dashboardSidebar {
+  background-color: #035677; /* secondary */
+  color: #BAD1FD;
+}
+#dashboardSidebar .nav-link {
+  color: #BAD1FD;
+}
+#dashboardSidebar .btn {
+  border-color: #dcf4ff;
+  color: #dcf4ff;
+}
+#dashboardSidebar .btn:hover {
+  background-color: #BAD1FD;
+  color: #035677;
+}
+
+/* Category Cards */
+.category-card {
+  background-color: #ffffff;
+  border: 2px solid #BAD1FD;
+  transition: transform 0.2s ease;
+}
+.category-card:hover {
+  transform: translateY(-5px);
+  border-color: #035677;
+}
+.category-card h6 {
+  color: #035677;
+}
+.category-card .fs-3 {
+  color: #BAD1FD;
+}
+
+/* Listings */
+.listing-card {
+  background-color: #ffffff;
+  border: 1px solid #dcdcdc;
+  transition: box-shadow 0.2s ease;
+}
+.listing-card:hover {
+  box-shadow: 0 4px 12px rgba(3, 86, 119, 0.2);
+}
+.listing-card h6 {
+  color: #035677;
+}
+.listing-card strong {
+  color: #035677;
+}
+
+/* Zoom effect for details page image */
+.zoom-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.zoom-img:hover {
+  transform: scale(1.05); /* zoom in slightly */
+  box-shadow: 0 6px 18px rgba(3, 86, 119, 0.3); /* accent shadow */
+}
+
+/* Modal image styling */
+.modal-content img {
+  max-height: 90vh;
+  object-fit: contain;
+}
+.modal-content {
+  text-align: center;
+}
+
+
+/* Buttons */
+.btn-success,
+.btn-primary {
+  background-color: #035677; /* accent */
+  border-color: #035677;
+  color: #ffffff;
+}
+.btn-success:hover,
+.btn-primary:hover {
+  background-color: #02445d;
+  border-color: #02445d;
+}
+.btn-outline-secondary {
+  border-color: #BAD1FD;
+  color: #BAD1FD;
+}
+.btn-outline-secondary:hover {
+  background-color: #BAD1FD;
+  color: #ffffff;
+}
+
+/* Badges */
+.badge {
+  background-color: #BAD1FD;
+  color: #ffffff;
+}
+
+/* Alerts */
+.alert-success {
+  background-color: #BAD1FD;
+  border-color: #035677;
+  color: #333;
+}
+.alert-danger {
+  background-color: #035677;
+  border-color: #02445d;
+  color: #ffffff;
+}
+
+/* Loader */
+#loader {
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #dcf4ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.circle-spinner {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  animation: rotate 1.5s linear infinite;
+}
+.circle-spinner div {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+  margin: -8px;
+  border-radius: 50%;
+  background: #035677;
+  animation: colorShift 1.5s ease-in-out infinite alternate;
+}
+.circle-spinner div:nth-child(1) { transform: rotate(0deg) translate(40px); animation-delay: 0s; }
+.circle-spinner div:nth-child(2) { transform: rotate(60deg) translate(40px); animation-delay: 0.1s; }
+.circle-spinner div:nth-child(3) { transform: rotate(120deg) translate(40px); animation-delay: 0.2s; }
+.circle-spinner div:nth-child(4) { transform: rotate(180deg) translate(40px); animation-delay: 0.3s; }
+.circle-spinner div:nth-child(5) { transform: rotate(240deg) translate(40px); animation-delay: 0.4s; }
+.circle-spinner div:nth-child(6) { transform: rotate(300deg) translate(40px); animation-delay: 0.5s; }
+
+@keyframes rotate {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+@keyframes colorShift {
+  0%   { background: #035677; }
+  100% { background: #BAD1FD; }
+}
